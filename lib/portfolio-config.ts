@@ -198,8 +198,8 @@ export const portfolio: PortfolioConfig = {
     {
       school: 'Government Polytechnic, Panaji',
       degree: 'Diploma, Computer Science and Engineering',
-      period: '2021 - 2024',
-      notes: '76.75%',
+      period: '2021 - 2023',
+      notes: '67.75%',
     },
     {
       school: 'Kendriya Vidyalaya No. 1, Vasco Da Gama, Goa',
