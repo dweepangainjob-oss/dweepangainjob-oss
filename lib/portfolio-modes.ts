@@ -29,9 +29,9 @@ export const portfolioModes = {
       'smart-tire-analyzer',
     ],
     skillCategories: [
-      'Languages',
-      'AI and Machine Learning',
-      'Data',
+      'Programming Languages',
+      'Artificial Intelligence & Machine Learning',
+      'AI Frameworks & Platforms',
     ],
   },
   'full-stack': {
@@ -46,10 +46,11 @@ export const portfolioModes = {
       'smart-tire-analyzer',
     ],
     skillCategories: [
-      'Languages',
-      'Data',
-      'Web Development',
-      'Databases and Tools',
+      'Programming Languages',
+      'Backend Development',
+      'Frontend Development',
+      'Databases',
+      'Cloud & DevOps',
     ],
   },
 } satisfies Record<string, PortfolioModeConfig>

@@ -80,11 +80,14 @@ export const portfolio: PortfolioConfig = {
     { label: 'GitHub', handle: '@Markes10', url: 'https://github.com/Markes10' },
   ],
   skills: [
-    { category: 'Languages', items: ['Python', 'JavaScript', 'TypeScript', 'Java', 'C', 'C++', 'SQL'] },
-    { category: 'AI and Machine Learning', items: ['Machine Learning', 'Deep Learning', 'Natural Language Processing (NLP)', 'LangChain', 'Retrieval-Augmented Generation (RAG)', 'Prompt Engineering', 'Agentic AI', 'Hugging Face', 'Ollama', 'Google Gemini API', 'Scikit-learn', 'TensorFlow', 'PyTorch', 'OpenCV', 'Computer Vision', 'MLOps'] },
-    { category: 'Data', items: ['Pandas', 'NumPy', 'Exploratory Data Analysis (EDA)', 'Data Cleaning and Preprocessing', 'Feature Engineering', 'Data Visualization'] },
-    { category: 'Web Development', items: ['React', 'Next.js', 'FastAPI', 'Node.js', 'Socket.io', 'REST APIs', 'HTML5', 'CSS3', 'Tailwind CSS'] },
-    { category: 'Databases and Tools', items: ['MySQL', 'Snowflake', 'ChromaDB', 'DVC', 'Git', 'Docker', 'CI/CD', 'Prometheus', 'Microsoft Azure', 'JWT'] },
+    { category: 'Programming Languages', items: ['Python', 'JavaScript', 'TypeScript', 'C++', 'CUDA C++', 'OpenSCAD', 'Lean 4'] },
+    { category: 'Artificial Intelligence & Machine Learning', items: ['Deep Learning', 'Machine Learning', 'NLP', 'Computer Vision', 'CNN', 'RNN', 'Transformers', 'LLM Integration', 'AI Agents', 'Semantic Search', 'Embeddings', 'OCR'] },
+    { category: 'Backend Development', items: ['FastAPI', 'Flask', 'Node.js', 'Express.js', 'REST APIs', 'SQLAlchemy'] },
+    { category: 'Frontend Development', items: ['React.js', 'Next.js', 'Svelte', 'HTML5', 'CSS3', 'Tailwind CSS', 'Vite'] },
+    { category: 'Databases', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'SQLite', 'Redis', 'Qdrant'] },
+    { category: 'AI Frameworks & Platforms', items: ['Hugging Face', 'OpenAI API', 'Gemini API', 'Ollama', 'Groq'] },
+    { category: 'Cloud & DevOps', items: ['Docker', 'Docker Compose', 'GitHub Actions', 'Google Cloud Storage', 'Netlify', 'Nginx'] },
+    { category: 'Security & Testing', items: ['JWT', 'AES', 'RSA', 'bcrypt', 'Pytest', 'Mocha', 'Chai'] },
   ],
   experience: [
     {
